@@ -1,4 +1,5 @@
 {
-  "api": "receptively-unerring-sheep.cloudpub.ru",
+  "api": "https://receptively-unerring-sheep.cloudpub.ru",
   "ws": "wss://receptively-unerring-sheep.cloudpub.ru/ws"
 }
+
